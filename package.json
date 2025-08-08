@@ -1,0 +1,22 @@
+{
+  "name": "reactus-login",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "tsx scripts/develop.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.0"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "reactus": "^0.6.1"
+  }
+}
