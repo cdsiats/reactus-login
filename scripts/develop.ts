@@ -19,6 +19,10 @@ async function develop() {
             res.setHeader("Content-Type", "text/html");
             res.end(await engine.render("@/pages/login", { title: "Login" }));
             return;
+        } else if (req.url === "/dashboard") {
+            res.setHeader("Content-Type", "text/html");
+            res.end(await engine.render("@/pages/dashboard", { title: "Dashboard" }));
+            return;
         }
         res.end("404 Not Found");
     });

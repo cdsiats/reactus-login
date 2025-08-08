@@ -1,0 +1,108 @@
+/* Layout */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f5f6fa;
+    font-family: system-ui, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background-color: #1f2937;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+/* Sidebar top section */
+.sidebar-content {
+    flex-grow: 1;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-bottom: 12px;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.sidebar nav a:hover {
+    background-color: #374151;
+}
+
+/* Logout button */
+.logout-btn {
+    background-color: #ef4444;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: #dc2626;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+    background-color: #fff;
+    padding: 16px 24px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.topbar h1 {
+    font-size: 1.5rem;
+    color: #111827;
+}
+
+/* Content Section */
+.content-section {
+    padding: 20px;
+}
+
+.content-section h2 {
+    margin-bottom: 12px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+thead {
+    background-color: #f3f4f6;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tr:hover {
+    background-color: #f9fafb;
+}
